@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>SecureData — Demo Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <span class="logo">✦</span>
+
+            <div>
+                <b>SecureData</b>
+                <small>DEMO CONSOLE</small>
+            </div>
+        </div>
+
+        <nav>
+            <a class="active" href="#">▦ &nbsp; Umumiy</a>
+            <a href="#records">▤ &nbsp; Demo yozuvlar</a>
+            <a href="#privacy">♧ &nbsp; Maxfiylik</a>
+        </nav>
+
+        <div class="side-note">
+            Faqat sun’iy test ma’lumotlari.
+            Haqiqiy shaxsiy ma’lumotlar yo‘q.
+        </div>
+
+    </aside>
+
+    <main>
+
+        <header>
+            <div>
+                <p class="eyebrow">ISH MAYDONI / DEMO</p>
+                <h1>Dashboard</h1>
+            </div>
+
+            <span class="pill">● TEST MODE</span>
+        </header>
+
+        <section class="hero">
+
+            <div>
+                <p class="eyebrow light">
+                    XAVFSIZLIK DEMONSTRATSIYASI
+                </p>
+
+                <h2>Ma’lumotlar ustidan nazorat.</h2>
+
+                <p>
+                    Bu panel ruxsatlar va ma’lumotlarni boshqarish
+                    g‘oyasini sun’iy namunalar bilan ko‘rsatadi.
+                </p>
+            </div>
+
+            <div class="hero-icon">◈</div>
+
+        </section>
+
+        <section class="stats">
+
+            <article>
+                <span>Demo yozuvlar</span>
+                <strong id="count">3</strong>
+                <small>Namuna ma’lumotlar</small>
+            </article>
+
+            <article>
+                <span>Faol qurilmalar</span>
+                <strong>0</strong>
+                <small>Haqiqiy qurilmaga ulanmagan</small>
+            </article>
+
+            <article>
+                <span>Yig‘ilgan shaxsiy ma’lumot</span>
+                <strong>0</strong>
+                <small>Maxfiylik himoyalangan</small>
+            </article>
+
+        </section>
+
+        <section id="records" class="panel">
+
+            <div class="panel-head">
+
+                <div>
+                    <p class="eyebrow">NAMUNALAR</p>
+                    <h3>Demo yozuvlar</h3>
+                </div>
+
+                <button id="reset">
+                    Namunalarni tiklash
+                </button>
+
+            </div>
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>NOMI</th>
+                            <th>TOIFA</th>
+                            <th>QIYMAT</th>
+                            <th>HOLAT</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="rows"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section id="privacy" class="privacy">
+
+            <div class="shield">✓</div>
+
+            <div>
+                <h3>Maxfiylik rejimi faol</h3>
+
+                <p>
+                    Bu statik demo panel serverga ulanmaydi,
+                    hech qanday haqiqiy ma’lumot qabul qilmaydi
+                    va brauzer tashqarisiga ma’lumot yubormaydi.
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            SecureData Demo · O‘quv loyihasi · 2026
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
